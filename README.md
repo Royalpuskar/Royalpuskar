@@ -14,6 +14,21 @@ Informatics student from Nepal, based in Indonesia. I build inspectable software
 
 Hackathon participation is self-reported; no award or ranking is claimed. The current rule-based prototype is not a certified detector or a deployed AI model.
 
+## Pinned repositories
+
+These six public projects are currently pinned on my GitHub profile:
+
+| Repository | Focus |
+| --- | --- |
+| [RSA-SENTINEL](https://github.com/Royalpuskar/RSA-SENTINEL) | Offline cryptographic dependency and source-pattern auditing |
+| [QUANTUM-SHIELD](https://github.com/Royalpuskar/QUANTUM-SHIELD) | Post-quantum capability checks and migration readiness |
+| [RADAR-NEXUS](https://github.com/Royalpuskar/RADAR-NEXUS) | Interactive simulation using synthetic radar tracks |
+| [SIGNAL-VISION](https://github.com/Royalpuskar/SIGNAL-VISION) | Browser-based signal processing and audio visualization |
+| [CRYPTO-ATLAS](https://github.com/Royalpuskar/CRYPTO-ATLAS) | Local certificate and public-key inventory |
+| [ECHO-DETECT](https://github.com/Royalpuskar/ECHO-DETECT) | Synthetic-only object-detection visualization |
+
+GitHub allows six profile pins. This selection highlights the available tools from my cryptography, signal-processing, and simulation work.
+
 ## Selected engineering work
 
 | Project | What to explore |
