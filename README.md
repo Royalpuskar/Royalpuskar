@@ -21,7 +21,7 @@ These six public projects are currently pinned on my GitHub profile:
 | Repository | Focus |
 | --- | --- |
 | [RSA-SENTINEL](https://github.com/Royalpuskar/RSA-SENTINEL) | Offline cryptographic dependency and source-pattern auditing |
-| [QUANTUM-SHIELD](https://github.com/Royalpuskar/QUANTUM-SHIELD) | Post-quantum capability checks and migration readiness |
+| [QUANTUM-SHIELD](https://github.com/Royalpuskar/QUANTUM-SHIELD) | Evidence-backed post-quantum algorithm-family signals from local OpenSSL output |
 | [RADAR-NEXUS](https://github.com/Royalpuskar/RADAR-NEXUS) | Interactive simulation using synthetic radar tracks |
 | [SIGNAL-VISION](https://github.com/Royalpuskar/SIGNAL-VISION) | Browser-based signal processing and audio visualization |
 | [CRYPTO-ATLAS](https://github.com/Royalpuskar/CRYPTO-ATLAS) | Local certificate and public-key inventory |
@@ -52,6 +52,7 @@ Revision-specific results from actual GitHub Actions and code reviews, not compe
 | Release Evidence | [15/15 Node tests passed](https://github.com/Royalpuskar/release-evidence/actions/runs/45004487148/job/137152918746); [Qodo review with no open findings](https://github.com/Royalpuskar/release-evidence/pull/9#issuecomment-7076608139) at `f6c99e2` |
 | Trust Path Explorer | [2/2 integration tests passed](https://github.com/Royalpuskar/trust-path-explorer/actions/runs/45005350966/job/137155631628) using Relate 1.1.0, head `ebabc35` |
 | Incident Handoff Lab | [8/8 tests passed](https://github.com/Royalpuskar/incident-handoff-lab/actions/runs/45004942432/job/137154311378), including all 1,024 synthetic answer combinations, head `3941a01` |
+| QUANTUM-SHIELD | [GitHub Actions passed on Python 3.10 and 3.12](https://github.com/Royalpuskar/QUANTUM-SHIELD/actions/runs/46802458863); six parser tests cover identifier boundaries and query failures, head `c6aa0c5` |
 
 ## Hackathon engineering projects
 
@@ -79,3 +80,4 @@ My research interests include AI agent permissions, identity security, data priv
 Build small. Test carefully. Document limitations. Improve with evidence.
 
 © 2026 Puskar (Royalpuskar). Original content rights reserved except where an applicable license grants permission. Third-party notices remain with their owners.
+
