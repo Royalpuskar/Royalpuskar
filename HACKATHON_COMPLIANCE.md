@@ -1,5 +1,20 @@
 # Hackathon submission and compliance register
 
+## December 10, 2026 — submission status (newest verification)
+
+Do not treat a GitHub commit, README, draft Devpost copy, successful CI or a Devpost portfolio project as a confirmed official contest entry. A valid submission requires the organizer/Devpost receipt and satisfaction of the real contest conditions.
+
+| Competition | Official deadline | Source and actionable status |
+| --- | --- | --- |
+| **Horizon 2026 (college)** | November 25, 23:59 WIB; **closed** | [BROOTHERHOOD PR #6](https://github.com/Royalpuskar/BROOTHERHOOD/pull/6) still draft. No verified submission receipt. |
+| **Qodo Software Factory** | End of December 2 Pacific; **closed** | [Release Evidence PR #9](https://github.com/Royalpuskar/release-evidence/pull/9) still draft. Organizer final Discussion submission not confirmed. Do not send late materials as on-time proof. |
+| **Relate by Neo4j** | December 11, 18:00 PST; **open, urgent** | [Copy-ready Devpost packet](https://github.com/Royalpuskar/trust-path-explorer/blob/hackathon/relate-runtime/DEVPOST_SUBMISSION.md), [candidate PR #1](https://github.com/Royalpuskar/trust-path-explorer/pull/1). New head 5de4bf7 passed [CI run 48501200824](https://github.com/Royalpuskar/trust-path-explorer/actions/runs/48501200824). **Required GitHub topic `relate` missing** at 2026-12-10 inspection; entrant must set it. Demo and Devpost receipt unverified. |
+| **GenHacks** | December 26, 17:00 EST; **open** | [Copy-ready Devpost packet](https://github.com/Royalpuskar/incident-handoff-lab/blob/hackathon/structured-handoff-export/DEVPOST_SUBMISSION.md), [candidate PR #2](https://github.com/Royalpuskar/incident-handoff-lab/pull/2). Earlier [11-test CI](https://github.com/Royalpuskar/incident-handoff-lab/actions/runs/45023082416) passed; updated documentation candidate needs current run. Hosted demo and Devpost receipt unverified. |
+| **Cognizant Open Agentic Web** | January 11, 2027, 08:00 PST; **open** | [Requirements and blocklist](https://github.com/Royalpuskar/consent-route-studio/blob/hackathon/spec-acceptance/DEVPOST_READINESS.md), [draft PR #1](https://github.com/Royalpuskar/consent-route-studio/pull/1). Repository still design-only: NO conforming runtime, deployed URL, public YouTube demo or screenshots; not submit-ready. |
+
+Devpost account and final form submissions must be performed in the authorized entrant's login (or ChatGPT Work with their consent and browser login, if available). Current GitHub connector has no Devpost submission action or repo-topic writer. No entries or merges were made via this report. Entrant must verify registration and eligibility before agreeing to the official rules.
+
+
 Reviewed 2026-11-22 against organizer rules. This register distinguishes implementation evidence from official submission, registration, eligibility, and review. A green test run does not establish award eligibility. Do not mark any submission complete without the organizer receipt or public discussion link.
 
 ## UMN Horizon 2026 — BROOTHERHOOD
