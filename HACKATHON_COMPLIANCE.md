@@ -1,5 +1,13 @@
 # Hackathon submission and compliance register
 
+## December 11, 2026 — GenHacks and Cognizant follow-up
+
+- **GenHacks:** The [11-test candidate implementation](https://github.com/Royalpuskar/incident-handoff-lab/pull/2) and [copy-ready Devpost packet](https://github.com/Royalpuskar/incident-handoff-lab/blob/hackathon/structured-handoff-export/DEVPOST_SUBMISSION.md) exist. Submission deadline December 26 at 5 PM EST. No verified final Devpost receipt, deployment or real video.
+- **Cognizant:** [Draft PR #1](https://github.com/Royalpuskar/consent-route-studio/pull/1) now contains a **local-only, synthetic, nonconforming prototype** of scoped category consent, field filtering, expiration, revocation and nonce replay rejection, with browser UI and 10 passing Node tests. [Actual CI](https://github.com/Royalpuskar/consent-route-studio/actions/runs/48712665967) passed on `5c01ed64010375cd061adb6f5a302f24d20fb516`. This is NOT a resolved Neuro SAN network or deployed compliant agentic website. Entrant original contribution, runtime integration, hosting, video and submission remain required before January 11, 2027.
+- **Devpost:** No signed-in Devpost submission integration is available in this chat. Do not call drafts or GitHub commits submitted. Save official confirmation links once the entrant finalizes forms.
+- **Neo4j:** Final submission must be completed on Devpost before December 11, 18:00 PST, and GitHub topic `relate` remains user-managed. Do not substitute prior illustrated video for an actual runtime demonstration unless the organizer accepts it.
+
+
 ## December 10, 2026 — submission status (newest verification)
 
 Do not treat a GitHub commit, README, draft Devpost copy, successful CI or a Devpost portfolio project as a confirmed official contest entry. A valid submission requires the organizer/Devpost receipt and satisfaction of the real contest conditions.
